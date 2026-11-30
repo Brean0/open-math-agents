@@ -1,0 +1,4 @@
+Partial family: (2, 4) fully completed equal-column splits: [0, 1, 2, 3, 4, 5] additional completed chunks: 46 of 90 at split 6
+Fully completed families: [(0, 1), (1, 1), (0, 2), (1, 2), (2, 2), (0, 3), (1, 3), (2, 3)] and total complete chunks: 8956 of 9540
+Compressed candidates at the start of the final logged split: 24
+Independent arithmetic check: all three coefficients matched at nine shifts in 1000 test words.
