@@ -1,0 +1,2 @@
+CROSSCHECK n=20 product_sieve=323 labelled=87960495537 primitive_survivors=4398009953 terms=0
+CROSSCHECK n=21 product_sieve=15 labelled=2097152 primitive_survivors=99858 terms=0
