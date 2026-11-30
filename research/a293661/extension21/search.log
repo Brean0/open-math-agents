@@ -1,0 +1,13 @@
+START pid=10514 from=20 through=21 cap_seconds=9000
+PROGRESS length=20 next_chunk=7 screened=5459397276
+PROGRESS length=20 next_chunk=15 screened=11233409643
+PROGRESS length=20 next_chunk=24 screened=16991690013
+PROGRESS length=20 next_chunk=33 screened=22038048117
+PROGRESS length=20 next_chunk=43 screened=27315503984
+PROGRESS length=20 next_chunk=54 screened=32086503645
+PROGRESS length=20 next_chunk=68 screened=37525773813
+PROGRESS length=20 next_chunk=86 screened=42812605288
+PROGRESS length=20 next_chunk=111 screened=47965529903
+PROGRESS length=20 next_chunk=155 screened=52892062272
+COMPLETE n=20 primitive=54975528948 residue_rejected=0 passed_residue=54975528948 divisor_rejected=54970313199 base2_rejected=5215749 trial_rejected=0 cycles=0 terms=0
+COMPLETE n=21 primitive=209430785460 residue_rejected=209402258140 passed_residue=28527320 divisor_rejected=28527320 base2_rejected=0 trial_rejected=0 cycles=0 terms=0
