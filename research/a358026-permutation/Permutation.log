@@ -1,0 +1,3 @@
+'PrimeThreeCase.all_prime_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeThreeCase.arbitrarily_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeThreeCase.Cover.positive_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
