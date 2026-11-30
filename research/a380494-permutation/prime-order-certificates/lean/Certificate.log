@@ -1,0 +1,2 @@
+'DigitMultiple.Certificate.prime_predecessor_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitMultiple.Certificate.before_all_larger' depends on axioms: [propext, Classical.choice, Quot.sound]
