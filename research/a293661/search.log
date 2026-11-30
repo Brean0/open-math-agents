@@ -1,0 +1,31 @@
+START pid=10024 from=2 through=19 cap_seconds=14400
+CERTIFIED length=2 least=31 octal=37 terms=2
+CERTIFIED length=2 least=47 octal=57 terms=2
+CERTIFIED length=2 least=13 octal=15 terms=2
+CERTIFIED length=2 least=29 octal=35 terms=2
+COMPLETE n=2 primitive=6 residue_rejected=2 passed_residue=4 divisor_rejected=0 base2_rejected=0 trial_rejected=0 cycles=4 terms=8
+COMPLETE n=3 primitive=20 residue_rejected=15 passed_residue=5 divisor_rejected=5 base2_rejected=0 trial_rejected=0 cycles=0 terms=0
+CERTIFIED length=4 least=607 octal=1137 terms=4
+CERTIFIED length=4 least=719 octal=1317 terms=4
+CERTIFIED length=4 least=751 octal=1357 terms=4
+CERTIFIED length=4 least=1021 octal=1775 terms=4
+CERTIFIED length=4 least=1759 octal=3337 terms=4
+COMPLETE n=4 primitive=60 residue_rejected=0 passed_residue=60 divisor_rejected=55 base2_rejected=0 trial_rejected=0 cycles=5 terms=20
+COMPLETE n=5 primitive=204 residue_rejected=180 passed_residue=24 divisor_rejected=24 base2_rejected=0 trial_rejected=0 cycles=0 terms=0
+CERTIFIED length=6 least=49103 octal=137717 terms=6
+CERTIFIED length=6 least=56299 octal=155753 terms=6
+COMPLETE n=6 primitive=670 residue_rejected=483 passed_residue=187 divisor_rejected=183 base2_rejected=2 trial_rejected=0 cycles=2 terms=12
+COMPLETE n=7 primitive=2340 residue_rejected=2220 passed_residue=120 divisor_rejected=119 base2_rejected=1 trial_rejected=0 cycles=0 terms=0
+CERTIFIED length=8 least=4127707 octal=17575733 terms=8
+COMPLETE n=8 primitive=8160 residue_rejected=0 passed_residue=8160 divisor_rejected=8110 base2_rejected=49 trial_rejected=0 cycles=1 terms=8
+COMPLETE n=9 primitive=29120 residue_rejected=28480 passed_residue=640 divisor_rejected=640 base2_rejected=0 trial_rejected=0 cycles=0 terms=0
+COMPLETE n=10 primitive=104754 residue_rejected=91939 passed_residue=12815 divisor_rejected=12777 base2_rejected=38 trial_rejected=0 cycles=0 terms=0
+COMPLETE n=11 primitive=381300 residue_rejected=377700 passed_residue=3600 divisor_rejected=3600 base2_rejected=0 trial_rejected=0 cycles=0 terms=0
+COMPLETE n=12 primitive=1397740 residue_rejected=0 passed_residue=1397740 divisor_rejected=1396310 base2_rejected=1430 trial_rejected=0 cycles=0 terms=0
+COMPLETE n=13 primitive=5162220 residue_rejected=5141340 passed_residue=20880 divisor_rejected=20880 base2_rejected=0 trial_rejected=0 cycles=0 terms=0
+COMPLETE n=14 primitive=19172790 residue_rejected=18158189 passed_residue=1014601 divisor_rejected=1014544 base2_rejected=57 trial_rejected=0 cycles=0 terms=0
+COMPLETE n=15 primitive=71582716 residue_rejected=71458692 passed_residue=124024 divisor_rejected=124024 base2_rejected=0 trial_rejected=0 cycles=0 terms=0
+COMPLETE n=16 primitive=268431360 residue_rejected=0 passed_residue=268431360 divisor_rejected=268403279 base2_rejected=28081 trial_rejected=0 cycles=0 terms=0
+COMPLETE n=17 primitive=1010580540 residue_rejected=1009830420 passed_residue=750120 divisor_rejected=750120 base2_rejected=0 trial_rejected=0 cycles=0 terms=0
+COMPLETE n=18 primitive=3817733920 residue_rejected=3730469438 passed_residue=87264482 divisor_rejected=87263807 base2_rejected=675 trial_rejected=0 cycles=0 terms=0
+COMPLETE n=19 primitive=14467258260 residue_rejected=14462658060 passed_residue=4600200 divisor_rejected=4600200 base2_rejected=0 trial_rejected=0 cycles=0 terms=0
