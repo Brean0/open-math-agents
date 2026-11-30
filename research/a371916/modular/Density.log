@@ -1,0 +1,2 @@
+'ZerolessTetranacci.trailing_zero_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZerolessTetranacci.trailing_zero_count_in_period' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+202 verified half-open significand intervals cover [1,10).
+For four arbitrary positive integer starters, a term with a zero in its first four digits occurs at index 13..39 of the ordinary linear recurrence.
+For the nonlinear recurrence a genuine digit deletion therefore occurs in every 36 consecutive transitions.

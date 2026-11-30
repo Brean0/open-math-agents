@@ -32,6 +32,6 @@ For an arbitrary state $x$, follow its forced steps for $h$ transitions to the f
 
 ## Verification and scope
 
-`Modular.lean` and `Units.lean` import the project's exact definition. The kernel checks the modular assertions and the 71-step recurrence with only its standard axioms. The self-contained `units_density.py` verifies the finite graph and its optimal frequency using Python's standard library. From a project mathlib environment compile the original statement as module `OMAStatements.S_oeis_a371916`, then compile `Modular.lean` followed by `Units.lean` with both module directories on `LEAN_PATH`. Run `python3 units_density.py` to replay the graph calculations.
+`Modular.lean`, `Units.lean`, and `Density.lean` use the project's exact definition. The Lean kernel checks all three assertions, including the interval and complete-period counts, with only its standard axioms. The self-contained `units_density.py` verifies the finite graph and its optimal frequency using Python's standard library. From a project mathlib environment compile the original statement as module `OMAStatements.S_oeis_a371916`, then compile `Modular.lean` followed by `Units.lean` and `Density.lean` with both module directories on `LEAN_PATH`. Run `python3 units_density.py` to replay the graph calculations.
 
 These results leave open whether a four-term state actually repeats. In particular, a forced trailing-zero deletion contracts one raw sum; the other three state entries persist, and the intervening sums can grow.
