@@ -1,0 +1,4 @@
+30000 terms, 456 new prime blocks, last leading prime 3229
+spontaneous trigger 2 (index, leading prime, output): [(22, 7, 18), (976, 127, 32)]
+propagated trigger 2 (index, leading prime, output): [(11, 5, 14), (13, 7, 16)]
+pure powers of 2 produced in these blocks: [(13, 7, 16), (976, 127, 32)]

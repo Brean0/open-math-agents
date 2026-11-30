@@ -1,0 +1,1 @@
+'PrimeBlock.special_prime_of_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
