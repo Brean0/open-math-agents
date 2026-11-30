@@ -1,0 +1,7 @@
+p=97 checked 98 drivers; possible larger prime predecessors: none
+p=101 checked 104 drivers; possible larger prime predecessors: 103 109
+p=103 checked 103 drivers; possible larger prime predecessors: 109
+p=107 checked 109 drivers; possible larger prime predecessors: 109
+p=109 checked 108 drivers; possible larger prime predecessors: none
+p=113 checked 117 drivers; possible larger prime predecessors: none
+p=127 checked 130 drivers; possible larger prime predecessors: none
