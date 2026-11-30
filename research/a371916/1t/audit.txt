@@ -1,0 +1,2 @@
+Checked 827,631 distinct full sampled states through index 1,000,190,133,959.
+Independent decimal replay agrees on both endpoints, starting at 999,653,638,144.
