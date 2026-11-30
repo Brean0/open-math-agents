@@ -1,0 +1,5 @@
+'WalkAngleCollision.iid_same_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkAngleCollision.iid_collision_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkAngleCollision.grid_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkAngleCollision.box_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkAngleCollision.grid_collision_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
