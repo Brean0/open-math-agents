@@ -1,0 +1,3 @@
+'OMA.S_oeis_a384503.fresh_factor_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a384503.unique_fresh_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a384503.smaller_prime_previously_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
