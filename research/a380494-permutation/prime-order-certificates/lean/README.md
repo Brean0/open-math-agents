@@ -12,8 +12,5 @@ $$B^{S(n)+128(n\bmod d)},$$
 
 where $S(n)$ is its decimal digit sum. All cutoffs have fewer than $10^{14}$ candidate integers, so $S(n)\le126$. Exponents therefore distinguish both digit sum and residue. Reducing modulo $B^{128d}-1$ makes multiplication of these packed sums cycle through residues modulo $d$. `Histogram.lean` proves a 14-stage decimal recurrence by splitting $n=10u+v$. `Coefficient.lean` proves that the $s$-th base-$B$ digit returns the exact number of residue-zero terms of digit sum $s$. `Rows97.lean` converts the resulting counts, witness divisibilities and digit sums into the mathematical rows required by the greedy-sequence theorem. All integer operations have arbitrary precision.
 
-From a checkout of the project's pinned formal-conjectures dependency with its mathlib cache installed, set OMA_FC to that checkout and run the verifier in this directory. It builds all modules in a temporary directory. The two canonical project modules are included verbatim.
 
-```sh
-OMA_FC=/path/to/formal-conjectures sh verify.sh
-```
+For a fresh replay set OMA_FC to the pinned formal-conjectures checkout with the mathlib cache, then run `sh verify.sh` in this directory. All prerequisite source modules ship alongside the certificate.
