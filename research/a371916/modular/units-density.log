@@ -1,0 +1,9 @@
+all 6561 state potentials range from -54 to 16; every one-step inequality verified
+event vertices 657 edges 5913
+maximum average inter-event interval 55 minimum trailing-zero frequency 1/55
+potential range 0 16
+attaining cycle (pre-event four digits, new units digit, gap)
+5979 6 55
+5393 2 55
+5131 4 55
+5717 8 55

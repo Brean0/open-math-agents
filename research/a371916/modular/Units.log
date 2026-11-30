@@ -1,0 +1,1 @@
+'ZerolessTetranacci.trailing_zero_in_every_71' depends on axioms: [propext, Classical.choice, Quot.sound]

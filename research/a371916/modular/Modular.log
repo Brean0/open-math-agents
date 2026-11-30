@@ -1,0 +1,2 @@
+'ZerolessTetranacci.period_dvd_of_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZerolessTetranacci.period_mod_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
