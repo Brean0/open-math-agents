@@ -17,3 +17,5 @@ If a prime $q'>q$ divides $X$, then $q'$ is fresh. The number $rq'$ is an unused
 **The blocks terminate.** Suppose every successive block restarts. Choose a positive power $B=r^e$ exceeding all terms up to and including the initial block start. The subsequent terms are exclusively $q_j$, $2q_j$, and $rq_{j+1}$, each divisible by a prime $q_j>r$ or $q_{j+1}>r$. None is $B$, so $B$ stays unused. At each restart $rq_{j+1}$ is the least unused positive multiple of $r$, hence $rq_{j+1}\le B$. This contradicts the strict increase of the infinite list $q_j$. The proved claim follows.
 
 Finally the debut indices of the infinitely many primes are unbounded: each finite prefix has only finitely many prime divisors. Thus times forcing 3 are unbounded. For a missing positive multiple $m$ of 3, the rule would produce a term at most $m$ at each such time. The greedy rule never repeats a term, and only finitely many positive integers are at most $m$. This contradiction proves the theorem.
+
+Lean checks the full theorem and the resulting unbounded powers of 3. [Standalone Lean proof](Three.lean).
