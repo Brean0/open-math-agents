@@ -1,0 +1,66 @@
+chain 1 from 17401095316291 to 17401095316291 window 0
+chain 2 from 17401095316291 to 17401095316301 window 0
+chain 3 from 25873454441603 to 25873454441617 window 0
+chain 4 from 25873454441603 to 25873454441621 window 0
+window 0 of 6412 cumulative lifts 9278648 short 821305 candidates 22 seconds 0.222973
+chain 5 from 24384645420323 to 24384645420353 window 1
+chain 6 from 30440365580743 to 30440365580771 window 1
+chain 7 from 60382464737813 to 60382464737857 window 1
+chain 8 from 41847641620571 to 41847641620613 window 4
+chain 9 from 10056673987123 to 10056673987169 window 42
+chain 10 from 93640886082493 to 93640886082547 window 75
+chain 11 from 83404938656549 to 83404938656597 window 102
+chain 12 from 83404938656549 to 83404938656603 window 102
+chain 13 from 83404938656549 to 83404938656609 window 102
+window 127 of 6412 cumulative lifts 1187666971 short 81565556 candidates 1045 seconds 21.0385
+window 255 of 6412 cumulative lifts 2375333940 short 144724067 candidates 1647 seconds 39.4228
+window 383 of 6412 cumulative lifts 3563000911 short 203518507 candidates 2122 seconds 57.6005
+window 511 of 6412 cumulative lifts 4750667876 short 256790394 candidates 2565 seconds 77.0625
+window 639 of 6412 cumulative lifts 5938334839 short 307326811 candidates 2911 seconds 94.0899
+window 767 of 6412 cumulative lifts 7126001814 short 354233690 candidates 3211 seconds 111.741
+window 895 of 6412 cumulative lifts 8313668793 short 398128867 candidates 3472 seconds 127.624
+window 1023 of 6412 cumulative lifts 9501335764 short 440563008 candidates 3741 seconds 144.167
+window 1151 of 6412 cumulative lifts 10689002739 short 480878861 candidates 3999 seconds 161.468
+window 1279 of 6412 cumulative lifts 11876669709 short 518348485 candidates 4218 seconds 175.563
+window 1407 of 6412 cumulative lifts 13064336675 short 554768825 candidates 4403 seconds 189.098
+window 1535 of 6412 cumulative lifts 14252003647 short 591218151 candidates 4584 seconds 203.561
+window 1663 of 6412 cumulative lifts 15439670615 short 623854331 candidates 4745 seconds 216.19
+window 1791 of 6412 cumulative lifts 16627337588 short 654604136 candidates 4894 seconds 228.143
+window 1919 of 6412 cumulative lifts 17815004559 short 686191379 candidates 5031 seconds 240.406
+window 2047 of 6412 cumulative lifts 19002671534 short 717030523 candidates 5155 seconds 252.312
+window 2175 of 6412 cumulative lifts 20190338508 short 746767797 candidates 5290 seconds 264.989
+window 2303 of 6412 cumulative lifts 21378005482 short 776017078 candidates 5410 seconds 278.154
+window 2431 of 6412 cumulative lifts 22565672456 short 804205511 candidates 5533 seconds 290.047
+window 2559 of 6412 cumulative lifts 23753339425 short 829741116 candidates 5616 seconds 301.123
+window 2687 of 6412 cumulative lifts 24941006394 short 856986425 candidates 5708 seconds 311.364
+window 2815 of 6412 cumulative lifts 26128673366 short 880135767 candidates 5778 seconds 321.35
+window 2943 of 6412 cumulative lifts 27316340344 short 904339900 candidates 5850 seconds 331.272
+window 3071 of 6412 cumulative lifts 28504007317 short 927136856 candidates 5937 seconds 343.155
+window 3199 of 6412 cumulative lifts 29691674287 short 947363286 candidates 6001 seconds 354.85
+chain 14 from 11563517648083 to 11563517648173 window 3200
+window 3327 of 6412 cumulative lifts 30879341259 short 968205372 candidates 6074 seconds 365.363
+window 3455 of 6412 cumulative lifts 32067008233 short 989410703 candidates 6125 seconds 374.856
+window 3583 of 6412 cumulative lifts 33254675202 short 1010477872 candidates 6157 seconds 384.102
+window 3711 of 6412 cumulative lifts 34442342181 short 1031268494 candidates 6190 seconds 392.474
+window 3839 of 6412 cumulative lifts 35630009153 short 1051135375 candidates 6219 seconds 400.059
+window 3967 of 6412 cumulative lifts 36817676123 short 1067784310 candidates 6249 seconds 408.366
+window 4095 of 6412 cumulative lifts 38005343096 short 1083952064 candidates 6271 seconds 415.717
+window 4223 of 6412 cumulative lifts 39193010071 short 1098102239 candidates 6286 seconds 426.426
+window 4351 of 6412 cumulative lifts 40380677048 short 1112097761 candidates 6304 seconds 436.014
+window 4479 of 6412 cumulative lifts 41568344016 short 1126744332 candidates 6325 seconds 441.779
+window 4607 of 6412 cumulative lifts 42756010989 short 1139808000 candidates 6330 seconds 446.06
+window 4735 of 6412 cumulative lifts 43943677960 short 1151848581 candidates 6344 seconds 450.138
+window 4863 of 6412 cumulative lifts 45131344927 short 1161909595 candidates 6351 seconds 454.124
+window 4991 of 6412 cumulative lifts 46319011891 short 1169924738 candidates 6355 seconds 458.184
+window 5119 of 6412 cumulative lifts 47506678870 short 1177064682 candidates 6358 seconds 461.253
+window 5247 of 6412 cumulative lifts 48694345843 short 1182870919 candidates 6359 seconds 464.211
+window 5375 of 6412 cumulative lifts 49882012813 short 1187863208 candidates 6360 seconds 467.138
+window 5503 of 6412 cumulative lifts 51069679793 short 1191775139 candidates 6360 seconds 470.026
+window 5631 of 6412 cumulative lifts 52257346765 short 1193714702 candidates 6360 seconds 472.687
+window 5759 of 6412 cumulative lifts 53445013740 short 1195481057 candidates 6362 seconds 475.374
+window 5887 of 6412 cumulative lifts 54632680713 short 1196940796 candidates 6362 seconds 478.029
+window 6015 of 6412 cumulative lifts 55820347691 short 1197191363 candidates 6362 seconds 480.608
+window 6143 of 6412 cumulative lifts 57008014676 short 1197445773 candidates 6362 seconds 483.183
+window 6271 of 6412 cumulative lifts 58195681644 short 1197685445 candidates 6362 seconds 485.783
+window 6399 of 6412 cumulative lifts 59383348600 short 1197931487 candidates 6362 seconds 488.367
+window 6411 of 6412 cumulative lifts 59494692378 short 1197951995 candidates 6362 seconds 488.608
