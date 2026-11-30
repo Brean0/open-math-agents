@@ -44,3 +44,7 @@ The pairwise strip estimate is a discrete version of the overlap argument for th
 For each slope, sort the integer heights $nh_i(x,y)=ny-(2i-n)x$. A two-pointer scan finds the largest number in a closed interval of length $n$. Returning the order for the best slope takes $O(n^2\log n)$ integer comparisons and $O(n)$ auxiliary space. [Python implementation](verify.py)
 
 Running `python3 verify.py` checks the exact harmonic inequality and every edge span for all 4,095 nonempty subsets of a $4\times3$ grid. It also checks a $12\times12$ grid, a perforated square, two long arms, and components separated by $10^{30}$ lattice units. The layout bandwidths in those four examples are 12, 9, 1, and 1.
+
+## Lean verification
+
+The theorem `GridBandwidth.square_grid_layout` constructs a vertex ordering for an arbitrary finite injective lattice configuration and proves the bound above on every adjacent pair. The file contains the strip count, incidence estimate and harmonic sum. It compiles with Mathlib and uses the axioms `propext`, `Classical.choice` and `Quot.sound`. [Complete Lean proof](SquareGridLayout.lean)
