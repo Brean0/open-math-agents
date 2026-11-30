@@ -31,6 +31,16 @@ case $url in
   */actions/runs/7) body='{"id":7,"path":".github/workflows/batch-check.yml","head_branch":"main","event":"schedule","repository":{"full_name":"o/r"},"head_repository":{"full_name":"o/r"}}' ;;
   */actions/artifacts/1/zip) cat "$FAKE/prev/prev.zip"; exit 0 ;;
   *check-proof.yml/runs\?status=*)
+    # FAIL_FIRST: the first attempt of every slice of that status fails; FAIL_ALWAYS: every attempt does
+    if [[ -n ${FAIL_ALWAYS:-} && $url == *status=$FAIL_ALWAYS* ]]; then exit 1; fi
+    if [[ -n ${FAIL_ALL:-} ]]; then exit 1; fi
+    # FAIL_OVER: a window of rejections longer than that many seconds always fails (GitHub's 502 on busy hours)
+    if [[ -n ${FAIL_OVER:-} && $url == *status=failure* ]]; then
+      r=${url#*created=}; (( $(date -u -d "${r#*..}" +%s) - $(date -u -d "${r%..*}" +%s) > FAIL_OVER )) && exit 1
+    fi
+    if [[ -n ${FAIL_FIRST:-} && $url == *status=$FAIL_FIRST* ]] && ! grep -qxF "$url" "$FAKE/failed" 2>/dev/null; then
+      echo "$url" >> "$FAKE/failed"; exit 1
+    fi
     st=${url#*status=}; st=${st%%&*}; range=${url#*created=}; from=${range%..*}; to=${range#*..}
     body=$(jq -c --arg s "$st" --arg f "$from" --arg t "$to" '{workflow_runs: [.[] | select(.conclusion == $s and .created_at >= $f and .created_at <= $t)]}' "$FAKE/runs.json") ;;
   search/issues*) body='{"items":[]}' ;;
@@ -56,4 +66,32 @@ PATH="$T/bin:$PATH" FAKE=$T GH_TOKEN=x REPO=o/r OUT="$T/out" MAX_SHARDS=2 GITHUB
   bash "$repo/tools/batch_census.sh" > "$T/log" 2>&1 || { cat "$T/log"; exit 1; }
 ! grep -q 'status=success' "$T/calls"
 grep 'status=failure' "$T/calls" | head -n 1 | grep -q "created=2026-11-24T18:00:00Z..2026-11-25T00:00:00Z"
-echo "batch census: 15-minute slices, green heads skipped, first census unchanged passed."
+# a slice that fails once is retried; accepted runs that stay unreadable are skipped; rejections that do stop it
+sed -i 's/name=none/name=bcensus/' "$T/gh"
+run() { rm -rf "$T/out"; : > "$T/calls"; rm -f "$T/failed"; PATH="$T/bin:$PATH" FAKE=$T GH_TOKEN=x REPO=o/r OUT="$T/out" \
+  MAX_SHARDS=2 GITHUB_SERVER_URL="$T/nowhere" CENSUS_RETRY_PAUSE=0 "$@" bash "$repo/tools/batch_census.sh" > "$T/log" 2>&1; }
+run env FAIL_FIRST=failure; grep -q "^11	$H1	" "$T/out/rej.tsv" && grep -q "^12	$H2	" "$T/out/rej.tsv"
+run env FAIL_ALWAYS=success; grep -q "^11	$H1	" "$T/out/rej.tsv" && ! grep -q "^12	" "$T/out/rej.tsv"
+grep -q "accepted runs from .* unreadable, skipped" "$T/log"
+# a window of rejections that keeps failing is read in 5-minute parts: nothing is lost
+run env FAIL_OVER=300 || { cat "$T/log"; exit 1; }
+grep -q "^11	$H1	" "$T/out/rej.tsv" && grep -q "^12	$H2	" "$T/out/rej.tsv"
+grep -q "read in 300-second parts" "$T/log"
+grep 'status=failure' "$T/calls" | grep -q "created=$(iso $((cursor - 21600)))..$(iso $((cursor - 21600 + 300)))"
+! grep -q "unreadable, skipped" "$T/log"
+# ... and in 1-minute parts when 5 minutes still fail
+run env FAIL_OVER=60 || { cat "$T/log"; exit 1; }
+grep -q "^11	$H1	" "$T/out/rej.tsv" && grep -q "read in 60-second parts" "$T/log"
+# rejections that stay unreadable are skipped with a warning: the census still succeeds and its cursor still advances
+# to the newest run it did read (the skipped windows are asked for again by the next census, inside its look-back)
+run env FAIL_ALWAYS=failure || { cat "$T/log"; exit 1; }
+grep -q "warning: rejected runs from .* unreadable, skipped" "$T/log"
+! grep -q "^11	" "$T/out/rej.tsv" && grep -q "^12	$H2	" "$T/out/rej.tsv"
+[[ $(cat "$T/out/cursor") == "$(iso $((cursor + 600)))" ]]
+# nothing readable at all: the cursor stays where the previous census left it (never moves backwards or empties)
+run env FAIL_ALWAYS=failure FAIL_ALL=1 || { cat "$T/log"; exit 1; }
+[[ $(cat "$T/out/cursor") == "$(iso "$cursor")" ]]
+# the split stops after its time budget: later failing windows are skipped whole, not split
+run env FAIL_OVER=300 CENSUS_SPLIT_BUDGET=-1 || { cat "$T/log"; exit 1; }
+! grep -q "second parts" "$T/log" && grep -q "warning: rejected runs" "$T/log"
+echo "batch census: 15-minute slices, green heads skipped, first census unchanged, slice retries, window splits and skips passed."
