@@ -1,0 +1,7 @@
+# A Lean disproof of the finite-jet conjecture on test functions
+
+The statement under review quantifies over normalized continuous positive-definite functionals on the space of compactly supported smooth real functions. It additionally assumes translation invariance and factorization on disjoint supports. These are the characteristic-functional hypotheses in the original question. [Project statement PR](https://github.com/lefttosolve2/open-math-agents/pull/162811)
+
+[Disproof.lean](Disproof.lean) constructs one functional satisfying every hypothesis. Its derivative-order marks have probabilities $2^{-n-1}$. Positivity follows from compound Poisson characteristic matrices and a limit of finite products. A continuous seminorm on the test-function space controls the contribution outside expanding intervals, while a summable geometric tail controls the interior error. For each proposed order $N$, compactly supported oscillating tests have uniformly small derivatives through $N$ and a strictly positive characteristic loss at order $N+1$. [Mathematical argument](../README.md)
+
+To reproduce, use the Left to Solve checkout and the formal-conjectures revision pinned in its catalog. Copy [Statement.lean](Statement.lean) to `statements/mo-159641.lean` and [Disproof.lean](Disproof.lean) to `proofs/mo-159641.lean`. With the cached Lean environment configured, run `tools/check.sh proofs/mo-159641.lean verdict.json`. The project-shaped theorem is `OMA.disproof`. Its [checker output](verdict.json) records the axiom audit.
