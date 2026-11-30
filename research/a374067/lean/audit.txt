@@ -1,0 +1,4 @@
+'ToeplitzRookPair.score_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToeplitzRookPair.degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToeplitzRookPair.pairs_eq_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToeplitzRookPair.pairs_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
