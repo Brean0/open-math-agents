@@ -1,0 +1,5 @@
+Order 2: checked 1 band-order/threshold pairs.
+Order 3: checked 6 band-order/threshold pairs.
+Order 4: checked 36 band-order/threshold pairs.
+Order 5: checked 240 band-order/threshold pairs.
+Order 6: checked 1800 band-order/threshold pairs.
