@@ -1,0 +1,4 @@
+'DigitMultiple.Certificate.rows97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitMultiple.Certificate.ninety_seven_before_every_larger_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
