@@ -14,16 +14,14 @@ exclude fresh prime factors at A steps, which must share divisors with two copri
 namespace OMA.R_oeis_a358026_R1
 open OMA.S_oeis_a358026
 
-/-- Every pure prime power occurs as a term. -/
-def H1 : Prop := ∀ p : ℕ, p.Prime → ∀ e : ℕ, ∃ i : ℕ, a (i+1) = p^e
-
-/-- A term required to share a divisor with each of two coprime inputs has no new prime factor. -/
-def H2 : Prop := ∀ k q : ℕ, (a (k+2)).Coprime (a (k+3)) → q.Prime → q ∣ a (k+4) →
-  ∃ j < k+3, q ∣ a (j+1)
-
 set_option maxHeartbeats 1200000 in
 set_option maxRecDepth 2048 in
-theorem main : H1 → H2 → type_of% @OMA.S_oeis_a358026.main := by
+private theorem assemble :
+    (∀ p : ℕ, p.Prime → ∀ e : ℕ, ∃ i : ℕ, a (i+1) = p^e) →
+    (∀ k q : ℕ, (a (k+2)).Coprime (a (k+3)) → q.Prime → q ∣ a (k+4) →
+      ∃ j < k+3, q ∣ a (j+1)) →
+    Set.BijOn a {n : ℕ | 1 ≤ n} {m : ℕ | 1 ≤ m} ∧
+      ∀ m n : ℕ, 1 ≤ m → m < n → (a m).Prime → (a n).Prime → a m < a n := by
   classical
 
   let x (i : ℕ) := a (i+1)
@@ -570,5 +568,14 @@ theorem main : H1 → H2 → type_of% @OMA.S_oeis_a358026.main := by
   · rintro m hm
     obtain ⟨i,hi⟩ := all_positive_of_cases arbitrarily_B hpowers m hm
     exact ⟨i+1,by simp,hi⟩
+
+/-- Every pure prime power occurs as a term. -/
+def H1 : Prop := ∀ p : ℕ, p.Prime → ∀ e : ℕ, ∃ i : ℕ, a (i+1) = p^e
+
+/-- A term required to share a divisor with each of two coprime inputs has no new prime factor. -/
+def H2 : Prop := ∀ k q : ℕ, (a (k+2)).Coprime (a (k+3)) → q.Prime → q ∣ a (k+4) →
+  ∃ j < k+3, q ∣ a (j+1)
+
+theorem main : H1 → H2 → type_of% @OMA.S_oeis_a358026.main := assemble
 
 end OMA.R_oeis_a358026_R1
