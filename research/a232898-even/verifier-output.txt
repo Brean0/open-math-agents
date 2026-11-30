@@ -1,0 +1,6 @@
+n=6, least coverage index=12
+n=12, least coverage index=25
+n=24, least coverage index=132
+n=48, least coverage index=181
+n=96, least coverage index=496
+moduli, residues, exact binomial checks, alternative CRT witnesses: 240 64008 1838 5
